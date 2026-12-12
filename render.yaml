@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: ariyan-glory-web
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: RUNNER_URL
+        sync: false
+      - key: RUNNER_SHARED_SECRET
+        sync: false
+      - key: WEB_PASSWORD
+        sync: false
